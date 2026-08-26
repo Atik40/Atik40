@@ -39,7 +39,7 @@
 
 ## 👨‍💻 About Me
 
-Hi! I am **Md. Atikur Rahman Atik**, an aspiring **IoT and Robotics Engineer, Machine Learning Enthusiast, and Embedded Systems Developer** from Dhaka, Bangladesh.
+
 
 I am studying **IoT and Robotics Engineering** at the **University of Frontier Technology, Bangladesh**. I am passionate about developing intelligent and connected systems by combining **Machine Learning, Explainable AI, IoT, Robotics, Embedded Systems, Computer Vision, and Mobile Application Development**.
 
@@ -57,7 +57,7 @@ I am studying **IoT and Robotics Engineering** at the **University of Frontier T
 
 
 
-> **My goal is to build reliable and intelligent systems that create meaningful real-world impact.**
+> 
 
 ---
 
