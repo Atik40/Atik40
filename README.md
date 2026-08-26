@@ -56,29 +56,9 @@ I enjoy transforming real-world problems into practical engineering solutions—
 - 🌐 Build web applications, intelligent dashboards, and WordPress websites
 - 🛜 Apply networking knowledge as a CCNA-certified technology enthusiast
 
-### 🧠 Machine Learning Interests
 
-- Machine Learning and Deep Learning
-- Explainable Artificial Intelligence
-- Computer Vision and Image Classification
-- Predictive Analytics and Decision-Support Systems
-- Multimodal and Multi-Source Learning
-- Human–Robot Interaction
-- AI for Healthcare and Smart Agriculture
-- Edge AI and Intelligent IoT Systems
 
-### 📌 Quick Highlights
 
-- 🎓 IoT and Robotics Engineering Student
-- 🧠 Machine Learning and Explainable AI Enthusiast
-- ⚙️ Embedded Systems and ESP32 Developer
-- 👁️ Computer Vision Explorer
-- 📱 Flutter Mobile Application Developer
-- 🌐 Web and WordPress Developer
-- 🛜 CCNA Certified through NACTAR
-- 🧩 Completed 80+ academic and practical projects
-- 📍 Based in Dhaka, Bangladesh
-- 🤝 Open to internships, research collaborations, and innovative projects
 
 > **My goal is to build reliable and intelligent systems that create meaningful real-world impact.**
 
