@@ -180,31 +180,7 @@ I enjoy transforming real-world problems into practical engineering solutions—
 
 ---
 
-## 🎯 Current Focus
 
-- Developing intelligent IoT monitoring and decision-support systems
-- Exploring Explainable Machine Learning for real-world applications
-- Applying Computer Vision and Deep Learning in healthcare and agriculture
-- Studying robotics acceptance and human–robot interaction
-- Integrating Machine Learning models with mobile and IoT applications
-- Improving embedded systems and real-time sensor integration
-- Conducting research using authentic and multi-source datasets
-
----
-
-## 🤝 Open to Collaboration
-
-I am interested in collaborating on projects involving:
-
-- Machine Learning and Explainable AI
-- IoT and Embedded Systems
-- Robotics and Automation
-- Computer Vision and Deep Learning
-- Smart Agriculture and Digital Healthcare
-- Web and Mobile Application Development
-- Research-oriented software and decision-support systems
-
----
 
 ## 📫 Connect With Me
 
