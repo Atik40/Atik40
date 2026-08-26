@@ -125,29 +125,7 @@ I am passionate about developing intelligent systems that combine **embedded har
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Atik40&bg_color=0d1117&color=22d3ee&line=38bdf8&point=ffffff&area=true&hide_border=true" />
 </p>
 
----
 
-## 🎯 Current Focus
-
-- Intelligent IoT monitoring and decision-support systems
-- Explainable machine learning for real-world applications
-- Robotics acceptance and human–robot interaction
-- Computer vision and deep learning for agriculture
-- Embedded systems and real-time sensor integration
-- Cross-platform mobile application development
-
----
-
-## 🤝 Let's Connect
-
-I am interested in collaborating on projects involving:
-
-- IoT and embedded systems
-- Robotics and automation
-- Machine learning and computer vision
-- Explainable Artificial Intelligence
-- Smart agriculture and digital healthcare
-- Web and mobile application development
 
 <p align="center">
   <a href="www.linkedin.com/in/md-atikur-rahman-atik-3508b7285">LinkedIn</a>
